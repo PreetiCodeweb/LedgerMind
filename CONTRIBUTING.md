@@ -24,4 +24,4 @@ Be respectful. Do not include private client data in issues, screenshots, or fix
 
 ## License
 
-This repository does not yet include a LICENSE file. Confirm the intended license with the owner before redistributing the code.
+By contributing, you agree that your contributions will be licensed under the MIT License.

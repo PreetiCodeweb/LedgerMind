@@ -23,3 +23,7 @@ Node tests cover API reads and writes, a multi-turn chatbot suite, and checked-i
 ### Repository publication
 
 The project was initialized as a Git repository, documented, and prepared for the empty GitHub repository `PreetiCodeweb/LedgerMind`. Local databases, caches, and dumps were excluded from version control.
+
+### License
+
+The owner confirmed the MIT License, and `LICENSE` was added.
