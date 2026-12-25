@@ -1,0 +1,24 @@
+flowchart TD
+  User[Financial analyst] --> Frontend[Next.js frontend]
+  Frontend --> API[Next.js API layer]
+  API --> Agent[AI agent]
+  API --> Services[Application services]
+  Agent --> Intent[Intent router]
+  Intent --> Tools[Agent tools]
+  Tools --> Retrieval[Database retrieval]
+  Services --> Clients[Client management]
+  Services --> Portfolios[Portfolio management]
+  Services --> Tickets[Ticket management]
+  Services --> Notes[Research notes]
+  Retrieval --> DB[(PostgreSQL or PGlite)]
+  Clients --> DB
+  Portfolios --> DB
+  Tickets --> DB
+  Notes --> DB
+  DB --> Results[Structured results]
+  Results --> Response[AI or API response]
+  Response --> Frontend
+  Models[Trained ML models] --> Risk[Risk monitor]
+  Models --> Priority[Ticket priority]
+  Risk --> Services
+  Priority --> Services
