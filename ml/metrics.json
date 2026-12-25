@@ -1,0 +1,36 @@
+{
+  "ticket": {
+    "accuracy": 0.9777777777777777,
+    "macro_f1": 0.9469804732962629,
+    "classes": {
+      "Low": {
+        "precision": 0.7619047619047619,
+        "recall": 1.0,
+        "f1": 0.8648648648648649,
+        "support": 16
+      },
+      "Medium": {
+        "precision": 1.0,
+        "recall": 0.9532710280373832,
+        "f1": 0.9760765550239234,
+        "support": 107
+      },
+      "High": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 102
+      }
+    },
+    "train_size": 675,
+    "test_size": 225,
+    "class_weight": "balanced"
+  },
+  "client_risk": {
+    "mae": 0.002509575588864692,
+    "r2": 0.9996270810843725,
+    "train_size": 600,
+    "test_size": 200,
+    "note": "Ridge regression on concentration, ticket volume, drawdown, and note flags. This is a scoring model trained on a reproducible synthetic desk distribution, not a live-market predictor."
+  }
+}

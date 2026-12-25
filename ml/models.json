@@ -1,0 +1,107 @@
+{
+  "ticket": {
+    "classes": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "coef": [
+      [
+        -2.700022733342856,
+        -2.840682907384428,
+        -3.1117920097227314,
+        -1.3771597511300977
+      ],
+      [
+        -1.7274917557262164,
+        1.4357615429129043,
+        -0.46502885779904196,
+        0.7138677023725305
+      ],
+      [
+        4.427514489069069,
+        1.4049213644715253,
+        3.5768208675217745,
+        0.6632920487575693
+      ]
+    ],
+    "intercept": [
+      -3.834313208593431,
+      1.8626552528871354,
+      1.971657955706292
+    ],
+    "mean": [
+      0.5985185185185186,
+      0.5037037037037037,
+      0.48658452849992956,
+      0.6722530864197535
+    ],
+    "scale": [
+      0.9158671410348943,
+      0.6806758523057863,
+      0.29328289270430385,
+      0.3338542083744364
+    ],
+    "high_words": [
+      "urgent",
+      "breach",
+      "fraud",
+      "drawdown",
+      "risk",
+      "review required",
+      "margin"
+    ],
+    "medium_words": [
+      "follow-up",
+      "review",
+      "rebalance",
+      "missing"
+    ]
+  },
+  "client_risk": {
+    "coef": [
+      0.3730750941913218,
+      0.21603107365598437,
+      0.24478263443981857,
+      0.14687835899771365
+    ],
+    "intercept": 0.009578206338672013,
+    "kind": "ridge-regression"
+  },
+  "metrics": {
+    "ticket": {
+      "accuracy": 0.9777777777777777,
+      "macro_f1": 0.9469804732962629,
+      "classes": {
+        "Low": {
+          "precision": 0.7619047619047619,
+          "recall": 1.0,
+          "f1": 0.8648648648648649,
+          "support": 16
+        },
+        "Medium": {
+          "precision": 1.0,
+          "recall": 0.9532710280373832,
+          "f1": 0.9760765550239234,
+          "support": 107
+        },
+        "High": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 102
+        }
+      },
+      "train_size": 675,
+      "test_size": 225,
+      "class_weight": "balanced"
+    },
+    "client_risk": {
+      "mae": 0.002509575588864692,
+      "r2": 0.9996270810843725,
+      "train_size": 600,
+      "test_size": 200,
+      "note": "Ridge regression on concentration, ticket volume, drawdown, and note flags. This is a scoring model trained on a reproducible synthetic desk distribution, not a live-market predictor."
+    }
+  }
+}
